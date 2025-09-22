@@ -26,7 +26,7 @@ The browser will render the canvas as 300px wide, but Percy will render the canv
 
 3. Open http://localhost:5173
 
-   ![Correct screenshot](/Users/joe/workspace/tmp/percy-repro/assets/image-20250922121840193.png)
+   ![Correct screenshot](./assets/image-20250922121840193.png)
 
 4. `export PERCY_TOKEN=...`
 
@@ -34,4 +34,4 @@ The browser will render the canvas as 300px wide, but Percy will render the canv
 
 6. Open the resulting Percy build
 
-   ![Incorrect screenshot from Percy](/Users/joe/workspace/tmp/percy-repro/assets/image-20250922122119615.png)
+   ![Incorrect screenshot from Percy](./assets/image-20250922122119615.png)
