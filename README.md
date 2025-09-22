@@ -8,6 +8,16 @@ When a `<canvas>` element has a CSS width exceeding that of its parent element, 
 
 When Percy serialises the `<canvas>` to an image, it incorrectly resizes that image to fit inside the parent element.
 
+For example, if we have:
+
+```html
+<div style="width: 200px">
+  <canvas style="width: 300px" />
+</div>
+```
+
+The browser will render the canvas as 300px wide, but Percy will render the canvas as 200px wide.
+
 ## Steps
 
 1. `yarn install`
